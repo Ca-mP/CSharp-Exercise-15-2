@@ -1,0 +1,16 @@
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\CloneCustomer.Form1.resources
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\CloneCustomer.csproj.GenerateResource.cache
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\CloneCustomer.GeneratedMSBuildEditorConfig.editorconfig
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\CloneCustomer.AssemblyInfoInputs.cache
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\CloneCustomer.AssemblyInfo.cs
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\CloneCustomer.csproj.CoreCompileInputs.cache
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\bin\Debug\net7.0-windows\CloneCustomer.exe
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\bin\Debug\net7.0-windows\CloneCustomer.deps.json
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\bin\Debug\net7.0-windows\CloneCustomer.runtimeconfig.json
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\bin\Debug\net7.0-windows\CloneCustomer.dll
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\bin\Debug\net7.0-windows\CloneCustomer.pdb
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\CloneCustomer.dll
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\refint\CloneCustomer.dll
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\CloneCustomer.pdb
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\CloneCustomer.genruntimeconfig.cache
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\ref\CloneCustomer.dll
